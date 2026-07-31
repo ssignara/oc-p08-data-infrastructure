@@ -1,0 +1,5 @@
+rootkey.csv
+*.pem
+.env
+.env.*
+!.env.example

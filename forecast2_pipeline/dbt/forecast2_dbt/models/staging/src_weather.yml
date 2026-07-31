@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: weather_raw
+    database: forecast2
+    schema: public
+    tables:
+      - name: weather_infoclimat
