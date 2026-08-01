@@ -3,3 +3,21 @@ rootkey.csv
 .env
 .env.*
 !.env.example
+
+# Fichiers locaux et personnels
+_protected/
+.DS_Store
+**/.DS_Store
+arborescence.txt
+Projet_*_arborescence*.txt
+cleanup_report.txt
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
+*.dmg
+*.mov
+*.zip
+*.tar.gz
